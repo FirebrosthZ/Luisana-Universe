@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="disco" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#6a4db0"/>
+      <stop offset="45%" stop-color="#2a2160"/>
+      <stop offset="100%" stop-color="#0a0a22"/>
+    </radialGradient>
+    <radialGradient id="brillo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#bfe0ff" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#bfe0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arm1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9b5cff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#37e6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arm2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7ad9" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#5a7bff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ele" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfe0ff"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <circle cx="128" cy="128" r="120" fill="url(#brillo)" opacity=".5"/>
+  <circle cx="128" cy="128" r="116" fill="none" stroke="#cfeaff" stroke-width="3" opacity=".85"/>
+  <circle cx="128" cy="128" r="112" fill="url(#disco)"/>
+
+  <g opacity=".9">
+    <ellipse cx="128" cy="128" rx="96" ry="40" fill="url(#arm1)" transform="rotate(25 128 128)"/>
+    <ellipse cx="128" cy="128" rx="96" ry="40" fill="url(#arm2)" transform="rotate(115 128 128)"/>
+    <ellipse cx="128" cy="128" rx="78" ry="30" fill="url(#arm1)" transform="rotate(70 128 128)"/>
+    <ellipse cx="128" cy="128" rx="60" ry="22" fill="url(#arm2)" transform="rotate(150 128 128)"/>
+  </g>
+  <circle cx="128" cy="120" r="34" fill="url(#brillo)" opacity=".55"/>
+
+  <g fill="#ffffff">
+    <circle cx="70" cy="60" r="2.2"/><circle cx="190" cy="78" r="1.8"/><circle cx="60" cy="150" r="1.6"/>
+    <circle cx="200" cy="160" r="2.4"/><circle cx="150" cy="50" r="1.5"/><circle cx="95" cy="200" r="2"/>
+    <circle cx="175" cy="195" r="1.6"/><circle cx="45" cy="110" r="1.4"/><circle cx="210" cy="120" r="1.6"/>
+    <circle cx="120" cy="210" r="1.5"/><circle cx="85" cy="95" r="1.3"/><circle cx="165" cy="110" r="1.3"/>
+    <circle cx="110" cy="75" r="1.2"/><circle cx="140" cy="180" r="1.4"/><circle cx="72" cy="178" r="1.3"/>
+  </g>
+  <g fill="#ffd9f5">
+    <circle cx="100" cy="140" r="1.6"/><circle cx="160" cy="150" r="1.4"/><circle cx="130" cy="95" r="1.5"/>
+  </g>
+
+  <text x="128" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="150" font-weight="700" fill="url(#ele)" filter="url(#glow)"
+        stroke="#7fa8d8" stroke-width="1.5">L</text>
+</svg>
